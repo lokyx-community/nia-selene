@@ -1,0 +1,154 @@
+{
+ "name": "Nia Selene",
+ "version": "selene-r3",
+ "file": "nia-selene-Q4_K_M.gguf",
+ "size": 2741248992,
+ "sha256": "ee5f4aace61704c429d67dc2adeda960a715155acf342a6081bbff3471004612",
+ "parts": [
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part00",
+   "size": 95000000,
+   "sha256": "9ef9a5b51665b82685087abb151d4749bf7d82f8faff7be378021c5ade091159"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part01",
+   "size": 95000000,
+   "sha256": "ec8755245b9a261b4b407a12352caae9c95e1a43300c1494d62e59497aea1d37"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part02",
+   "size": 95000000,
+   "sha256": "2a095f00479b5d37445d32c20b40dc1f26aa8e627a455c8618ae37ca5240d0f1"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part03",
+   "size": 95000000,
+   "sha256": "11249999840be71d8896a9b458591fa6e8eeab8bd35ba9ca248fda38d611dad4"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part04",
+   "size": 95000000,
+   "sha256": "afbdade5fbe9bce2f7cd2882d8dcebfb15200ec93336cd76e2780d4ef38c139a"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part05",
+   "size": 95000000,
+   "sha256": "4d2cc641d240893a482f4304a449449e63b2a2a65bd9581f9d9ba85bb392aa41"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part06",
+   "size": 95000000,
+   "sha256": "d9d736ddd39f9bc0585965d4f40641991386a51f535adb853ebb99b3919f38bc"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part07",
+   "size": 95000000,
+   "sha256": "f8c056420d671983bdc2ca6470224ecff670cc011da1655401a1cf759948735b"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part08",
+   "size": 95000000,
+   "sha256": "888bfdeb5cc8242af3fd23483664618c81e95c3b129b182c7667e8d235765000"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part09",
+   "size": 95000000,
+   "sha256": "50af43ed994eaf6664593d7363d2c32079cc140b6d3709a983e6365ba67271ea"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part10",
+   "size": 95000000,
+   "sha256": "9aa854d1ddaf1c60580e66d09e249caeae394578c260a9aae2e46ce56df697bb"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part11",
+   "size": 95000000,
+   "sha256": "1264cc70b114af057f8209d075d475618a51763378c2a5304d8ae83169023022"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part12",
+   "size": 95000000,
+   "sha256": "26b0ba4ccba3ad46c7f1c7ea04fd67968df9ac9b04f1b6277e71545c6cdd73ff"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part13",
+   "size": 95000000,
+   "sha256": "e08f1f496020d44fd7f0bda244ff1d0982b1cb2aab3955a24ad3ceda70a5ce3b"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part14",
+   "size": 95000000,
+   "sha256": "d0a20055dfbda6122683ba94ecddb39ce70993af927495919b9e030575b7f8cd"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part15",
+   "size": 95000000,
+   "sha256": "042d824a61d6cb862460d6f622beb6af2b145867d54aae718a97238c53651970"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part16",
+   "size": 95000000,
+   "sha256": "8de35cd143a5cece97e0ccbf1f5c91c4976131b0a9c518d1fe997cf5063bc7cb"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part17",
+   "size": 95000000,
+   "sha256": "9268e72670c7dd7eef8af452a347be36a184be47eaf6f867cb5716ca61f9036e"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part18",
+   "size": 95000000,
+   "sha256": "abba99732beaaa6a8201531c1c5378a3f07baf6d0ac254f68c0a5547b58614f6"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part19",
+   "size": 95000000,
+   "sha256": "9e26fd83bd7f6e1ac0c5453545c3601e2e9437dad9072eac68b8620d7015b0a5"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part20",
+   "size": 95000000,
+   "sha256": "bb458e8364607601ea45193c9969d84017bf7b5172524040bd927a55f11c7877"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part21",
+   "size": 95000000,
+   "sha256": "5c8f03b10837db4ff6a6ab7ae1a0c263eabf0dc3a5b29934d92579bcbba21357"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part22",
+   "size": 95000000,
+   "sha256": "bcd08096001b4f4af113b4b4f2dc08b53effbf0759555023cfb4ea40723898f6"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part23",
+   "size": 95000000,
+   "sha256": "493f3aa35683c7c55346b2fd0ac252a6a04fa3ae5e2f62ed8202cce1dec52c19"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part24",
+   "size": 95000000,
+   "sha256": "f85dfcaa999a5dd39530d047e345142cd071aee8dcc227593cc48c31a3d77f82"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part25",
+   "size": 95000000,
+   "sha256": "138fbe1d699054da99faa079268660d6ea154334a5e9487c1ce7a4d8c73e3670"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part26",
+   "size": 95000000,
+   "sha256": "2115434d2b2413878d309a708a1a207d5da4d7c3758690f4de3336364ed32cd1"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part27",
+   "size": 95000000,
+   "sha256": "7bd99d41617fd078851b3f66062e0767d79d40958cd644c22d3cca0dbae86d33"
+  },
+  {
+   "name": "nia-selene-Q4_K_M.gguf.part28",
+   "size": 81248992,
+   "sha256": "881b2830b902683d16af75400cc44aa062018fdcc5328f902e7c14f95f81ba9e"
+  }
+ ]
+}

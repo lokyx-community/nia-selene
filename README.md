@@ -2,14 +2,11 @@
 
 Nia is the money assistant in the Xenia wallet. Selene is her phone model: a 4B model (Qwen3.5-4B, fine-tuned) that runs fully offline on the phone through llama.cpp.
 
-## Files (release `selene-r3`)
+## Files
 
-| File | Size |
-|---|---|
-| `nia-selene-00001-of-00002.gguf` | 1.90 GB |
-| `nia-selene-00002-of-00002.gguf` | 0.84 GB |
+One GGUF in Q4_K_M (2.74 GB), stored as 29 pieces in `parts/` because GitHub keeps each file under 100 MB. `model.json` lists the pieces with their sizes and SHA-256, and the checksum of the joined file. The Xenia wallet downloads the pieces one by one, checks them and joins them on the phone.
 
-Together they are one GGUF in Q4_K_M, split because GitHub allows 2 GB per file. Put both in the same folder and load the first; llama.cpp finds the second. Checksums are in `SHA256SUMS`.
+To join them on a computer: `cat parts/nia-selene-Q4_K_M.gguf.part* > nia-selene-Q4_K_M.gguf`
 
 ## Scores (training run 3)
 
